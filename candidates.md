@@ -8,7 +8,7 @@ Scale 1–5 per criterion (5 = strongest).
 
 | # | Line | Chars | Drop reason |
 |---|------|-------|-------------|
-| 1 | Fix checkout null deref when cart line outlives session TTL | 58 | survivor |
+| 1 | Fix checkout null deref when cart line outlives session TTL | 59 | survivor |
 | 2 | Fix checkout 500 from null cart line after session expiry | 54 | survivor |
 | 3 | Revert deploy that blanked prod DATABASE_URL connection | 49 | survivor |
 | 4 | Run missing orders index migration before weekend traffic | 52 | survivor |
@@ -37,7 +37,7 @@ Scale 1–5 per criterion (5 = strongest).
 
 | # | Line | Chars | C1 | C2 | C3 | C4 | C5 |
 |---|------|-------|----|----|----|----|-----|
-| 1 | Fix checkout null deref when cart line outlives session TTL | 58 | 5 | 5 | 5 | 3 | 5 |
+| 1 | Fix checkout null deref when cart line outlives session TTL | 59 | 5 | 5 | 5 | 3 | 5 |
 | 2 | Fix checkout 500 from null cart line after session expiry | 54 | 5 | 4 | 5 | 3 | 5 |
 | 3 | Revert deploy that blanked prod DATABASE_URL connection | 49 | 5 | 5 | 5 | 4 | 5 |
 | 4 | Run missing orders index migration before weekend traffic | 52 | 5 | 4 | 4 | 4 | 5 |
@@ -87,7 +87,7 @@ Tournament champion from shortlist: **#1**.
 
 ❓ **Q3 — C3:** Could this sit in `git log` without embarrassment?
 
-➡️ Yes. No ticket IDs, no jokes, no ALL CAPS, no trailing period, 58 chars (under 72). Reads like something merged before locking laptops.
+➡️ Yes. No ticket IDs, no jokes, no ALL CAPS, no trailing period, 59 chars (under 72). Reads like something merged before locking laptops.
 
 ---
 
@@ -113,7 +113,7 @@ Tournament champion from shortlist: **#1**.
 Fix checkout null deref when cart line outlives session TTL
 ```
 
-58 characters, 58 UTF-8 bytes (ASCII).
+59 characters, 59 UTF-8 bytes (ASCII).
 
 ## main.ts revision note
 
